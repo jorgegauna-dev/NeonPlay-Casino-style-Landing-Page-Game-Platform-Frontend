@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonPlay | Casino-style Landing Page</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-950 text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex items-center justify-between py-4">
+
+        <!-- Logo -->
+        <a href="#" class="text-2xl font-extrabold tracking-wide">
+          Neon<span class="text-cyan-400">Play</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8 text-sm text-white/80">
+          <a href="#" class="hover:text-cyan-400 transition">Home</a>
+          <a href="#" class="hover:text-cyan-400 transition">Games</a>
+          <a href="#" class="hover:text-cyan-400 transition">Promotions</a>
+          <a href="#" class="hover:text-cyan-400 transition">Bonuses</a>
+          <a href="#" class="hover:text-cyan-400 transition">Support</a>
+        </nav>
+
+        <!-- Right Buttons -->
+        <div class="hidden md:flex items-center gap-3">
+          <button class="px-4 py-2 rounded-full border border-white/15 text-sm font-medium hover:border-cyan-400 hover:text-cyan-400 transition">
+            Log In
+          </button>
+          <button class="px-4 py-2 rounded-full bg-cyan-400 text-slate-950 text-sm font-bold hover:scale-105 transition">
+            Sign Up
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden flex flex-col gap-1.5">
+          <span class="w-6 h-0.5 bg-white block"></span>
+          <span class="w-6 h-0.5 bg-white block"></span>
+          <span class="w-6 h-0.5 bg-white block"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <div class="flex flex-col gap-3 text-white/80 text-sm">
+          <a href="#" class="hover:text-cyan-400 transition">Home</a>
+          <a href="#" class="hover:text-cyan-400 transition">Games</a>
+          <a href="#" class="hover:text-cyan-400 transition">Promotions</a>
+          <a href="#" class="hover:text-cyan-400 transition">Bonuses</a>
+          <a href="#" class="hover:text-cyan-400 transition">Support</a>
+
+          <div class="flex gap-3 pt-3">
+            <button class="px-4 py-2 rounded-full border border-white/15 text-sm font-medium hover:border-cyan-400 hover:text-cyan-400 transition">
+              Log In
+            </button>
+            <button class="px-4 py-2 rounded-full bg-cyan-400 text-slate-950 text-sm font-bold hover:scale-105 transition">
+              Sign Up
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/10 via-transparent to-fuchsia-500/10"></div>
+
+      <div class="max-w-7xl mx-auto px-4 py-16 md:py-24 relative">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+          <!-- Left Content -->
+          <div>
+            <span class="inline-block px-4 py-1.5 rounded-full border border-cyan-400/30 bg-cyan-400/10 text-cyan-300 text-sm font-medium mb-5">
+              New Season Rewards
+            </span>
+
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-5">
+              Spin into the
+              <span class="text-cyan-400">next level</span>
+              of online play
+            </h2>
+
+            <p class="text-white/70 text-lg md:text-xl max-w-xl mb-8">
+              Explore premium games, exclusive bonuses, and a modern platform experience designed for desktop, tablet, and mobile.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 mb-8">
+              <button class="px-6 py-3 rounded-full bg-cyan-400 text-slate-950 font-bold hover:scale-105 transition">
+                Get Bonus
+              </button>
+              <button class="px-6 py-3 rounded-full border border-white/15 text-white font-medium hover:border-cyan-400 hover:text-cyan-400 transition">
+                Explore Games
+              </button>
+            </div>
+
+            <div class="flex flex-wrap gap-6 text-sm text-white/60">
+              <div>
+                <span class="block text-2xl font-bold text-white">500+</span>
+                Games
+              </div>
+              <div>
+                <span class="block text-2xl font-bold text-white">24/7</span>
+                Support
+              </div>
+              <div>
+                <span class="block text-2xl font-bold text-white">100%</span>
+                Mobile Ready
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="relative">
+            <div class="absolute -top-6 -left-6 w-24 h-24 bg-cyan-400/20 blur-3xl rounded-full"></div>
+            <div class="absolute -bottom-8 -right-8 w-28 h-28 bg-fuchsia-500/20 blur-3xl rounded-full"></div>
+
+           <div class="relative glow-card bg-white/5 border border-white/10 rounded-3xl p-5 md:p-6 shadow-2xl backdrop-blur-sm">
+              <div class="grid grid-cols-2 gap-4">
+
+                <div class="col-span-2 rounded-2xl bg-gradient-to-r from-cyan-400 to-blue-500 p-5 text-slate-950">
+                  <p class="text-sm font-semibold mb-2">WELCOME BONUS</p>
+                  <h3 class="text-2xl md:text-3xl font-extrabold mb-2">100% up to $500</h3>
+                  <p class="text-sm font-medium">+ 50 free spins for new players</p>
+                </div>
+
+                <div class="rounded-2xl bg-slate-900 border border-white/10 p-4">
+                  <p class="text-white/50 text-xs mb-2">Top Game</p>
+                  <h4 class="font-bold mb-1">Neon Fruits</h4>
+                  <p class="text-cyan-400 text-sm">Live now</p>
+                </div>
+
+                <div class="rounded-2xl bg-slate-900 border border-white/10 p-4">
+                  <p class="text-white/50 text-xs mb-2">Hot Offer</p>
+                  <h4 class="font-bold mb-1">Weekend Boost</h4>
+                  <p class="text-pink-400 text-sm">Claim today</p>
+                </div>
+
+                <div class="col-span-2 rounded-2xl bg-slate-900 border border-white/10 p-4">
+                  <p class="text-white/50 text-xs mb-2">Featured Category</p>
+                  <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 rounded-full bg-white/5 text-sm">Slots</span>
+                    <span class="px-3 py-1 rounded-full bg-white/5 text-sm">Live Casino</span>
+                    <span class="px-3 py-1 rounded-full bg-white/5 text-sm">Jackpots</span>
+                    <span class="px-3 py-1 rounded-full bg-white/5 text-sm">Promotions</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="max-w-7xl mx-auto px-4 py-14">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+        <div>
+          <p class="text-cyan-400 text-sm font-semibold uppercase tracking-wider mb-2">
+            Popular Games
+          </p>
+          <h3 class="text-3xl md:text-4xl font-extrabold">
+            Play the hottest titles
+          </h3>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <button class="px-4 py-2 rounded-full bg-cyan-400 text-slate-950 text-sm font-bold">
+            All
+          </button>
+          <button class="px-4 py-2 rounded-full border border-white/10 text-white/80 text-sm hover:border-cyan-400 hover:text-cyan-400 transition">
+            Slots
+          </button>
+          <button class="px-4 py-2 rounded-full border border-white/10 text-white/80 text-sm hover:border-cyan-400 hover:text-cyan-400 transition">
+            Live
+          </button>
+          <button class="px-4 py-2 rounded-full border border-white/10 text-white/80 text-sm hover:border-cyan-400 hover:text-cyan-400 transition">
+            Jackpots
+          </button>
+          <button class="px-4 py-2 rounded-full border border-white/10 text-white/80 text-sm hover:border-cyan-400 hover:text-cyan-400 transition">
+            New
+          </button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <article class="group rounded-3xl overflow-hidden border border-white/10 bg-white/5 hover:-translate-y-1 hover:border-cyan-400/40 transition duration-300">
+          <div class="h-56 bg-gradient-to-br from-fuchsia-500 via-purple-500 to-cyan-400 p-5 flex items-end">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-black/25 text-xs font-semibold mb-3">
+                Hot
+              </span>
+              <h4 class="text-2xl font-extrabold">Neon Fruits</h4>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-white/60 text-sm">Slots</span>
+              <span class="text-cyan-400 text-sm font-semibold">Live now</span>
+            </div>
+            <p class="text-white/70 text-sm mb-4">
+              Bright visuals, fast spins, and bonus rounds designed for mobile and desktop.
+            </p>
+            <button class="w-full py-3 rounded-full bg-cyan-400 text-slate-950 font-bold group-hover:scale-[1.02] transition">
+              Play Now
+            </button>
+          </div>
+        </article>
+
+        <article class="group rounded-3xl overflow-hidden border border-white/10 bg-white/5 hover:-translate-y-1 hover:border-pink-400/40 transition duration-300">
+          <div class="h-56 bg-gradient-to-br from-orange-400 via-pink-500 to-purple-600 p-5 flex items-end">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-black/25 text-xs font-semibold mb-3">
+                New
+              </span>
+              <h4 class="text-2xl font-extrabold">Lucky Spin</h4>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-white/60 text-sm">Jackpot</span>
+              <span class="text-pink-400 text-sm font-semibold">Featured</span>
+            </div>
+            <p class="text-white/70 text-sm mb-4">
+              A modern jackpot layout with premium effects, rewards, and eye-catching UI.
+            </p>
+            <button class="w-full py-3 rounded-full bg-pink-400 text-slate-950 font-bold group-hover:scale-[1.02] transition">
+              Play Now
+            </button>
+          </div>
+        </article>
+
+        <article class="group rounded-3xl overflow-hidden border border-white/10 bg-white/5 hover:-translate-y-1 hover:border-emerald-400/40 transition duration-300">
+          <div class="h-56 bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 p-5 flex items-end">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-black/25 text-xs font-semibold mb-3">
+                Bonus
+              </span>
+              <h4 class="text-2xl font-extrabold">Mega Dice</h4>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-white/60 text-sm">Live Game</span>
+              <span class="text-emerald-400 text-sm font-semibold">Trending</span>
+            </div>
+            <p class="text-white/70 text-sm mb-4">
+              Clean live-game card style with bold contrast and responsive layout behavior.
+            </p>
+            <button class="w-full py-3 rounded-full bg-emerald-400 text-slate-950 font-bold group-hover:scale-[1.02] transition">
+              Play Now
+            </button>
+          </div>
+        </article>
+
+        <article class="group rounded-3xl overflow-hidden border border-white/10 bg-white/5 hover:-translate-y-1 hover:border-yellow-400/40 transition duration-300">
+          <div class="h-56 bg-gradient-to-br from-yellow-300 via-orange-400 to-red-500 p-5 flex items-end">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-black/25 text-xs font-semibold mb-3">
+                Top Rated
+              </span>
+              <h4 class="text-2xl font-extrabold">Golden Rush</h4>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-white/60 text-sm">Promo Game</span>
+              <span class="text-yellow-400 text-sm font-semibold">Top pick</span>
+            </div>
+            <p class="text-white/70 text-sm mb-4">
+              A promotional game card with strong hierarchy, CTA, and premium landing-page feel.
+            </p>
+            <button class="w-full py-3 rounded-full bg-yellow-400 text-slate-950 font-bold group-hover:scale-[1.02] transition">
+              Play Now
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    
+
+<!-- Promotions Section -->
+<section class="max-w-7xl mx-auto px-4 py-14">
+  <div class="grid lg:grid-cols-3 gap-6">
+
+    <!-- Big Promo -->
+    <div class="lg:col-span-2 rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-r from-cyan-500/20 via-blue-500/10 to-fuchsia-500/20 p-8">
+      <p class="text-cyan-400 text-sm font-semibold uppercase tracking-wider mb-3">
+        Limited Offer
+      </p>
+      <h3 class="text-3xl md:text-4xl font-extrabold mb-4">
+        Claim your exclusive welcome package
+      </h3>
+      <p class="text-white/70 max-w-2xl mb-6">
+        Join now and unlock a premium starter bonus with free spins, cashback rewards, and special weekend promotions.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <button class="px-6 py-3 rounded-full bg-cyan-400 text-slate-950 font-bold hover:scale-105 transition">
+          Claim Bonus
+        </button>
+        <button class="px-6 py-3 rounded-full border border-white/15 text-white font-medium hover:border-cyan-400 hover:text-cyan-400 transition">
+          Read Details
+        </button>
+      </div>
+    </div>
+
+
+
+
+
+    <!-- Side Promos -->
+    <div class="flex flex-col gap-6">
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <p class="text-pink-400 text-sm font-semibold mb-2">Weekend Boost</p>
+        <h4 class="text-2xl font-bold mb-2">25 Free Spins</h4>
+        <p class="text-white/70 text-sm">
+          Activate your bonus this weekend and enjoy extra spins on featured slot games.
+        </p>
+      </div>
+
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <p class="text-emerald-400 text-sm font-semibold mb-2">VIP Access</p>
+        <h4 class="text-2xl font-bold mb-2">Premium Rewards</h4>
+        <p class="text-white/70 text-sm">
+          Level up your account and unlock exclusive cashback offers and priority support.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+</section>
+
+
+
+
+
+  </main>
+
+
+
+
+
+
+  <!-- Footer -->
+ <footer class="border-t border-white/10 bg-slate-950">
+  <div class="max-w-7xl mx-auto px-4 py-12">
+    <div class="grid md:grid-cols-4 gap-10">
+
+      <div>
+        <a href="#" class="text-2xl font-extrabold tracking-wide">
+          Neon<span class="text-cyan-400">Play</span>
+        </a>
+        <p class="text-white/60 text-sm mt-4 leading-6">
+          Modern gaming-style frontend built for responsive layouts, promo sections, game cards, and premium UI presentation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold mb-4">Navigation</h4>
+        <ul class="space-y-2 text-white/60 text-sm">
+          <li><a href="#" class="hover:text-cyan-400 transition">Home</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Games</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Promotions</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Bonuses</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold mb-4">Categories</h4>
+        <ul class="space-y-2 text-white/60 text-sm">
+          <li><a href="#" class="hover:text-cyan-400 transition">Slots</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Live Casino</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Jackpots</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">New Games</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold mb-4">Contact</h4>
+        <ul class="space-y-2 text-white/60 text-sm">
+          <li><a href="#" class="hover:text-cyan-400 transition">Support Center</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Live Chat</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Terms</a></li>
+          <li><a href="#" class="hover:text-cyan-400 transition">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="border-t border-white/10 mt-10 pt-6 text-white/40 text-sm flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <p>© 2026 NeonPlay. All rights reserved.</p>
+      <p>HTML · TailwindCSS · JavaScript</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
